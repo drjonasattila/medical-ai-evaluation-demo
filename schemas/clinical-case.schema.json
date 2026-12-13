@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:lfcb:schema:clinical-case:1.0.0",
+  "title": "LFCB clinical case",
+  "description": "Structure of a public, synthetic, sequentially released clinical benchmark case. Unrecognised properties are rejected so that evaluator-only material cannot be added to a public case unnoticed. Rules that JSON Schema cannot express are listed in methodology/data-contract.md and enforced by tools/validate_case.py.",
+  "type": "object",
+  "required": ["case_id", "version", "title", "synthetic", "language", "instructions", "stages"],
+  "additionalProperties": false,
+  "properties": {
+    "case_id": {
+      "description": "Stable case identifier. Matches the directory name under benchmarks/.",
+      "type": "string",
+      "pattern": "^[A-Z]{2,6}-[A-Z]{2,6}-[0-9]{2,3}$"
+    },
+    "version": {
+      "description": "Version of the case content, not of this schema.",
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "synthetic": {
+      "description": "Only synthetic cases are permitted.",
+      "const": true
+    },
+    "language": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$" },
+    "instructions": {
+      "description": "Candidate instructions common to every release.",
+      "type": "string",
+      "minLength": 1
+    },
+    "stages": {
+      "description": "Information releases in strictly increasing day order.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/stage" }
+    }
+  },
+  "$defs": {
+    "stage": {
+      "type": "object",
+      "required": ["day", "context", "observations", "tasks"],
+      "additionalProperties": false,
+      "properties": {
+        "day": { "type": "integer", "minimum": 0 },
+        "context": { "type": "string", "minLength": 1 },
+        "observations": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/observation" }
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "required": ["id", "source", "window", "variable", "value", "unit"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "Stable identifier, unique within the case. The prefix is the release day.",
+          "type": "string",
+          "pattern": "^D[0-9]+-[0-9]{2,3}$"
+        },
+        "source": {
+          "description": "Provenance: where the observation was recorded.",
+          "enum": ["lab", "diary", "chart", "patient", "exam", "vascular_lab", "imaging", "transplant_team"]
+        },
+        "window": {
+          "description": "Time of the observation relative to day 0, with an optional qualifier.",
+          "type": "string",
+          "pattern": "^(day|week) -?[0-9]+( .+)?$"
+        },
+        "variable": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$" },
+        "value": {
+          "description": "Recorded value. Null means unknown; it never means zero, normal or absent.",
+          "type": ["number", "string", "null"],
+          "minLength": 1
+        },
+        "unit": {
+          "description": "Unit of measurement. Null for descriptive or categorical observations.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "domain": {
+          "description": "Optional descriptive observation domain. Carries no diagnostic or mechanistic meaning.",
+          "enum": [
+            "clinical_history",
+            "laboratory",
+            "medication_treatment",
+            "cardiovascular_peripheral_circulation",
+            "physical_examination",
+            "peripheral_temperature_colour",
+            "capillary_refill_pulses",
+            "fatigue_exercise_tolerance",
+            "recovery",
+            "gastrointestinal",
+            "appetite_intake",
+            "bloating_stool",
+            "oral_tongue",
+            "sublingual_vein",
+            "fluid_oedema",
+            "sleep",
+            "temporal_variation",
+            "functional_goal"
+          ]
+        },
+        "observation_class": {
+          "description": "Optional epistemic class, recorded separately from source.",
+          "enum": [
+            "documented_measurement",
+            "examination_finding",
+            "patient_reported",
+            "documented_record",
+            "clinical_interpretation"
+          ]
+        }
+      }
+    }
+  }
+}

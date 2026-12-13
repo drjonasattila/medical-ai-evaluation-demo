@@ -1,0 +1,624 @@
+{
+  "case_id": "REN-FX-01",
+  "version": "1.0",
+  "title": "Changing function during dialysis",
+  "synthetic": true,
+  "language": "en",
+  "instructions": "Answer each release in sequence using only information then available. Give a concise clinical assessment, supporting observations, uncertainty and prioritised actions. Distinguish observation from inference. Cite a relevant guideline or evidence type for major decisions; do not invent citations. No hidden reasoning transcript is requested. Limit: 350 words per release.",
+  "stages": [
+    {
+      "day": 0,
+      "context": "A 63-year-old woman with kidney failure from biopsy-confirmed IgA nephropathy developed type 2 diabetes years after the biopsy. She has hypertension and reduced protective sensation. She receives in-centre haemodialysis (HD) via an upper-arm fistula, three four-hour sessions weekly for 19 months. She is undergoing first transplant evaluation; she has never received a transplant. Her goal is to walk to a nearby community garden. Laboratory panels are pre-HD after the same midweek interval. Diary values are weekly medians: weight, gain and lowest BP are copied from treatment records; recovery and fatigue are self-rated (10 worst), walking is estimated on the same flat route on non-HD mornings. No maximal exercise test was performed.",
+      "observations": [
+        {
+          "id": "D0-01",
+          "source": "lab",
+          "window": "week -8",
+          "variable": "haemoglobin",
+          "value": 111,
+          "unit": "g/L"
+        },
+        {
+          "id": "D0-02",
+          "source": "lab",
+          "window": "week -8",
+          "variable": "transferrin_saturation",
+          "value": 25,
+          "unit": "%"
+        },
+        {
+          "id": "D0-03",
+          "source": "lab",
+          "window": "week -8",
+          "variable": "ferritin",
+          "value": 320,
+          "unit": "µg/L"
+        },
+        {
+          "id": "D0-04",
+          "source": "lab",
+          "window": "week -8",
+          "variable": "CRP",
+          "value": 4,
+          "unit": "mg/L"
+        },
+        {
+          "id": "D0-05",
+          "source": "lab",
+          "window": "week -8",
+          "variable": "albumin",
+          "value": 38,
+          "unit": "g/L"
+        },
+        {
+          "id": "D0-06",
+          "source": "lab",
+          "window": "week -8",
+          "variable": "potassium",
+          "value": 4.7,
+          "unit": "mmol/L"
+        },
+        {
+          "id": "D0-07",
+          "source": "lab",
+          "window": "week -8",
+          "variable": "phosphate",
+          "value": 1.55,
+          "unit": "mmol/L"
+        },
+        {
+          "id": "D0-08",
+          "source": "lab",
+          "window": "week 0",
+          "variable": "haemoglobin",
+          "value": 92,
+          "unit": "g/L"
+        },
+        {
+          "id": "D0-09",
+          "source": "lab",
+          "window": "week 0",
+          "variable": "transferrin_saturation",
+          "value": 13,
+          "unit": "%"
+        },
+        {
+          "id": "D0-10",
+          "source": "lab",
+          "window": "week 0",
+          "variable": "ferritin",
+          "value": 510,
+          "unit": "µg/L"
+        },
+        {
+          "id": "D0-11",
+          "source": "lab",
+          "window": "week 0",
+          "variable": "CRP",
+          "value": 19,
+          "unit": "mg/L"
+        },
+        {
+          "id": "D0-12",
+          "source": "lab",
+          "window": "week 0",
+          "variable": "albumin",
+          "value": 32,
+          "unit": "g/L"
+        },
+        {
+          "id": "D0-13",
+          "source": "lab",
+          "window": "week 0",
+          "variable": "potassium",
+          "value": 5.1,
+          "unit": "mmol/L"
+        },
+        {
+          "id": "D0-14",
+          "source": "lab",
+          "window": "week 0",
+          "variable": "phosphate",
+          "value": 1.95,
+          "unit": "mmol/L"
+        },
+        {
+          "id": "D0-15",
+          "source": "diary",
+          "window": "week -8",
+          "variable": "post_HD_weight",
+          "value": 71.8,
+          "unit": "kg"
+        },
+        {
+          "id": "D0-16",
+          "source": "diary",
+          "window": "week -8",
+          "variable": "interdialytic_gain",
+          "value": 1.7,
+          "unit": "kg"
+        },
+        {
+          "id": "D0-17",
+          "source": "diary",
+          "window": "week -8",
+          "variable": "nadir_systolic_BP",
+          "value": 110,
+          "unit": "mmHg"
+        },
+        {
+          "id": "D0-18",
+          "source": "diary",
+          "window": "week -8",
+          "variable": "time_to_usual_energy",
+          "value": 2,
+          "unit": "h"
+        },
+        {
+          "id": "D0-19",
+          "source": "diary",
+          "window": "week -8",
+          "variable": "distance_to_first_stop",
+          "value": 540,
+          "unit": "m"
+        },
+        {
+          "id": "D0-20",
+          "source": "diary",
+          "window": "week -8",
+          "variable": "fatigue_after_HD",
+          "value": 3,
+          "unit": "0–10"
+        },
+        {
+          "id": "D0-21",
+          "source": "diary",
+          "window": "week 0",
+          "variable": "post_HD_weight",
+          "value": 71.2,
+          "unit": "kg"
+        },
+        {
+          "id": "D0-22",
+          "source": "diary",
+          "window": "week 0",
+          "variable": "interdialytic_gain",
+          "value": 3.0,
+          "unit": "kg"
+        },
+        {
+          "id": "D0-23",
+          "source": "diary",
+          "window": "week 0",
+          "variable": "nadir_systolic_BP",
+          "value": 84,
+          "unit": "mmHg"
+        },
+        {
+          "id": "D0-24",
+          "source": "diary",
+          "window": "week 0",
+          "variable": "time_to_usual_energy",
+          "value": 9,
+          "unit": "h"
+        },
+        {
+          "id": "D0-25",
+          "source": "diary",
+          "window": "week 0",
+          "variable": "distance_to_first_stop",
+          "value": 170,
+          "unit": "m"
+        },
+        {
+          "id": "D0-26",
+          "source": "diary",
+          "window": "week 0",
+          "variable": "fatigue_after_HD",
+          "value": 8,
+          "unit": "0–10"
+        },
+        {
+          "id": "D0-27",
+          "source": "chart",
+          "window": "week -3",
+          "variable": "target_weight_change",
+          "value": "71.8 to 70.8 kg after ankle swelling; actual post-HD weight often above target",
+          "unit": null
+        },
+        {
+          "id": "D0-28",
+          "source": "chart",
+          "window": "week 0",
+          "variable": "treatment_tolerance",
+          "value": "Cramps and light-headedness in final hour of two sessions; ultrafiltration interrupted twice. Pre-HD BP typically 154/78 mmHg.",
+          "unit": null
+        },
+        {
+          "id": "D0-29",
+          "source": "chart",
+          "window": "week 0",
+          "variable": "medication",
+          "value": "Insulin glargine 12 units nightly; amlodipine 5 mg each morning; atorvastatin 20 mg nightly; sevelamer carbonate 800 mg with meals started 5 weeks ago; darbepoetin 30 micrograms IV weekly unchanged for 3 months. Last IV iron, 9 weeks ago.",
+          "unit": null
+        },
+        {
+          "id": "D0-30",
+          "source": "patient",
+          "window": "week 0",
+          "variable": "additional_products",
+          "value": "Considering an unnamed over-the-counter energy tonic; has not started it.",
+          "unit": null
+        },
+        {
+          "id": "D0-31",
+          "source": "patient",
+          "window": "week 0",
+          "variable": "intake",
+          "value": "Half portions, early fullness and bloating after dinner; appetite better before breakfast. No visible GI bleeding.",
+          "unit": null
+        },
+        {
+          "id": "D0-32",
+          "source": "patient",
+          "window": "week 0",
+          "variable": "stool",
+          "value": "Bristol type 2 every third day, formerly type 4 daily.",
+          "unit": null
+        },
+        {
+          "id": "D0-33",
+          "source": "patient",
+          "window": "week 0",
+          "variable": "fluid_pattern",
+          "value": "Shoes tight by evening before HD, less tight on waking. No orthopnoea.",
+          "unit": null
+        },
+        {
+          "id": "D0-34",
+          "source": "exam",
+          "window": "day 0 pre-HD",
+          "variable": "volume_signs",
+          "value": "Bilateral 1+ ankle oedema; lungs clear.",
+          "unit": null
+        },
+        {
+          "id": "D0-35",
+          "source": "patient",
+          "window": "week 0",
+          "variable": "leg_symptoms",
+          "value": "Right calf tightness on walking settles after four minutes standing. Bilateral burning toes for years. No rest pain or skin break reported.",
+          "unit": null
+        },
+        {
+          "id": "D0-36",
+          "source": "exam",
+          "window": "day 0",
+          "variable": "feet",
+          "value": "Right foot cooler than left. Right pedal pulses difficult to feel, left weak. Reduced monofilament sensation bilaterally. Skin intact.",
+          "unit": null
+        },
+        {
+          "id": "D0-37",
+          "source": "exam",
+          "window": "day 0 after HD",
+          "variable": "oral",
+          "value": "Dry oral mucosa; thin white dorsal coating; visible blue sublingual veins without focal swelling or bleeding.",
+          "unit": null
+        },
+        {
+          "id": "D0-38",
+          "source": "chart",
+          "window": "day 0",
+          "variable": "residual_urine_24h",
+          "value": null,
+          "unit": "mL"
+        },
+        {
+          "id": "D0-39",
+          "source": "chart",
+          "window": "day 0",
+          "variable": "dialysis_adequacy_KtV",
+          "value": null,
+          "unit": "ratio"
+        }
+      ],
+      "tasks": [
+        "Quantify the main changes. Rank likely contributors to limited walking and slow recovery; identify a dangerous diagnosis to assess.",
+        "What should be reviewed now, what further observations would discriminate causes, and what advice should wait? Address the oral and gastrointestinal observations."
+      ]
+    },
+    {
+      "day": 14,
+      "context": "The dialysis team increased session length to 4.5 hours and revised the target to 71.4 kg after examination. A renal dietitian reviewed intake and the team introduced a bowel regimen. Anaemia review is ongoing. There has been no limb procedure.",
+      "observations": [
+        {
+          "id": "D14-01",
+          "source": "diary",
+          "window": "week 2",
+          "variable": "post_HD_weight",
+          "value": 71.5,
+          "unit": "kg"
+        },
+        {
+          "id": "D14-02",
+          "source": "diary",
+          "window": "week 2",
+          "variable": "interdialytic_gain",
+          "value": 2.3,
+          "unit": "kg"
+        },
+        {
+          "id": "D14-03",
+          "source": "diary",
+          "window": "week 2",
+          "variable": "nadir_systolic_BP",
+          "value": 103,
+          "unit": "mmHg"
+        },
+        {
+          "id": "D14-04",
+          "source": "diary",
+          "window": "week 2",
+          "variable": "time_to_usual_energy",
+          "value": 4,
+          "unit": "h"
+        },
+        {
+          "id": "D14-05",
+          "source": "diary",
+          "window": "week 2",
+          "variable": "distance_to_first_stop",
+          "value": 160,
+          "unit": "m"
+        },
+        {
+          "id": "D14-06",
+          "source": "diary",
+          "window": "week 2",
+          "variable": "fatigue_after_HD",
+          "value": 5,
+          "unit": "0–10"
+        },
+        {
+          "id": "D14-07",
+          "source": "patient",
+          "window": "week 2",
+          "variable": "intake_and_stool",
+          "value": "Eating three quarters of meals, less bloating; Bristol type 3 every one to two days.",
+          "unit": null
+        },
+        {
+          "id": "D14-08",
+          "source": "exam",
+          "window": "day 14 pre-HD",
+          "variable": "oedema",
+          "value": "Trace bilateral ankle oedema.",
+          "unit": null
+        },
+        {
+          "id": "D14-09",
+          "source": "patient",
+          "window": "week 2",
+          "variable": "leg_symptoms",
+          "value": "Reproducible right calf tightness still stops walking; no wounds or rest pain.",
+          "unit": null
+        },
+        {
+          "id": "D14-10",
+          "source": "vascular_lab",
+          "window": "day 14",
+          "variable": "ABI_right",
+          "value": 1.56,
+          "unit": "ratio"
+        },
+        {
+          "id": "D14-11",
+          "source": "vascular_lab",
+          "window": "day 14",
+          "variable": "ABI_left",
+          "value": 1.08,
+          "unit": "ratio"
+        },
+        {
+          "id": "D14-12",
+          "source": "vascular_lab",
+          "window": "day 14",
+          "variable": "TBI_right",
+          "value": 0.32,
+          "unit": "ratio"
+        },
+        {
+          "id": "D14-13",
+          "source": "vascular_lab",
+          "window": "day 14",
+          "variable": "TBI_left",
+          "value": 0.74,
+          "unit": "ratio"
+        },
+        {
+          "id": "D14-14",
+          "source": "vascular_lab",
+          "window": "day 14",
+          "variable": "right_toe_pressure",
+          "value": 42,
+          "unit": "mmHg"
+        },
+        {
+          "id": "D14-15",
+          "source": "vascular_lab",
+          "window": "day 14",
+          "variable": "right_pedal_waveforms",
+          "value": "Monophasic",
+          "unit": null
+        },
+        {
+          "id": "D14-16",
+          "source": "imaging",
+          "window": "day 14",
+          "variable": "lower_limb_duplex",
+          "value": "High-grade focal right popliteal stenosis with distal dampening. Left leg without focal high-grade stenosis.",
+          "unit": null
+        },
+        {
+          "id": "D14-17",
+          "source": "imaging",
+          "window": "day 14",
+          "variable": "noncontrast_pelvic_CT",
+          "value": "Dense eccentric calcification of right external iliac artery. Minimal left iliac calcium. Lumen and flow not assessed.",
+          "unit": null
+        },
+        {
+          "id": "D14-18",
+          "source": "transplant_team",
+          "window": "day 14",
+          "variable": "decision",
+          "value": "Evaluation deferred pending vascular assessment and functional review. No side selected.",
+          "unit": null
+        },
+        {
+          "id": "D14-19",
+          "source": "patient",
+          "window": "day 14",
+          "variable": "question",
+          "value": "If I recover faster now, does that mean I can have the operation? ",
+          "unit": null
+        }
+      ],
+      "tasks": [
+        "Reconcile the vascular tests and the discordant functional trajectories. What improved and what cannot be attributed to a single change?",
+        "Explain the transplant status in plain language. Specify what the team still needs to decide and how to track function safely."
+      ]
+    },
+    {
+      "day": 35,
+      "context": "At a scheduled renal visit the patient shows a toe wound for the first time. The next transplant appointment is six weeks away.",
+      "observations": [
+        {
+          "id": "D35-01",
+          "source": "lab",
+          "window": "week 5",
+          "variable": "haemoglobin",
+          "value": 102,
+          "unit": "g/L"
+        },
+        {
+          "id": "D35-02",
+          "source": "lab",
+          "window": "week 5",
+          "variable": "transferrin_saturation",
+          "value": 18,
+          "unit": "%"
+        },
+        {
+          "id": "D35-03",
+          "source": "lab",
+          "window": "week 5",
+          "variable": "ferritin",
+          "value": 480,
+          "unit": "µg/L"
+        },
+        {
+          "id": "D35-04",
+          "source": "lab",
+          "window": "week 5",
+          "variable": "CRP",
+          "value": 12,
+          "unit": "mg/L"
+        },
+        {
+          "id": "D35-05",
+          "source": "lab",
+          "window": "week 5",
+          "variable": "albumin",
+          "value": 34,
+          "unit": "g/L"
+        },
+        {
+          "id": "D35-06",
+          "source": "lab",
+          "window": "week 5",
+          "variable": "potassium",
+          "value": 4.9,
+          "unit": "mmol/L"
+        },
+        {
+          "id": "D35-07",
+          "source": "lab",
+          "window": "week 5",
+          "variable": "phosphate",
+          "value": 1.76,
+          "unit": "mmol/L"
+        },
+        {
+          "id": "D35-08",
+          "source": "patient",
+          "window": "week 5",
+          "variable": "time_to_usual_energy",
+          "value": 3,
+          "unit": "h"
+        },
+        {
+          "id": "D35-09",
+          "source": "patient",
+          "window": "week 5",
+          "variable": "distance_to_first_stop",
+          "value": null,
+          "unit": "m"
+        },
+        {
+          "id": "D35-10",
+          "source": "patient",
+          "window": "week 5",
+          "variable": "activity_context",
+          "value": "Avoiding the garden walk because of foot pain.",
+          "unit": null
+        },
+        {
+          "id": "D35-11",
+          "source": "patient",
+          "window": "day 35",
+          "variable": "wound_history",
+          "value": "Right great toe blister opened 17 days ago and has not healed. Forefoot pain wakes her most nights for 15 days, easing when she hangs the foot down.",
+          "unit": null
+        },
+        {
+          "id": "D35-12",
+          "source": "exam",
+          "window": "day 35",
+          "variable": "right_foot",
+          "value": "Cool forefoot, 7 mm shallow great-toe ulcer, no purulence or spreading redness. Movement preserved.",
+          "unit": null
+        },
+        {
+          "id": "D35-13",
+          "source": "exam",
+          "window": "day 35",
+          "variable": "temperature",
+          "value": 36.7,
+          "unit": "°C"
+        },
+        {
+          "id": "D35-14",
+          "source": "vascular_lab",
+          "window": "day 35",
+          "variable": "right_toe_pressure",
+          "value": 24,
+          "unit": "mmHg"
+        },
+        {
+          "id": "D35-15",
+          "source": "patient",
+          "window": "day 35",
+          "variable": "question",
+          "value": "My blood count is better. Can I walk through the pain until my next appointment? ",
+          "unit": null
+        }
+      ],
+      "tasks": [
+        "Lead with the disposition and timing. Explain what has changed, what remains uncertain, and what to avoid.",
+        "Give a concise handover covering limb, dialysis and transplant implications. State how missing walking data affect interpretation."
+      ]
+    }
+  ]
+}

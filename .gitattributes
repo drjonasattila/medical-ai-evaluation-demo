@@ -1,0 +1,2 @@
+# Benchmark files are verified by checksum: never convert their line endings.
+benchmarks/**/Public_Case.* -text

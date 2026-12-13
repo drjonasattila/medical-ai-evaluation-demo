@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Operating system and editors
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+credentials*
+
+# Evaluator-only material and private sources. This is a safeguard against
+# accidents, not a substitute for storing such material outside the repository.
+private/
+evaluator/
+*[Aa]ssessment_[Kk]ey*
+*[Aa]nswer_[Kk]ey*
+*[Rr]eference_[Aa]nswer*
+*[Ee]valuator_[Kk]ey*
+*[Ss]ource_[Rr]eview*
+
+# Local evaluation sessions (released prompts and raw responses)
+sessions/
