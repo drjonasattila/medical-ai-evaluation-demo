@@ -7,7 +7,7 @@ This portfolio demonstrates a structured approach to finding such problems: a
 synthetic clinical benchmark, released in stages, that tests how a system reasons
 as a patient's condition changes.
 
-**[Discuss an evaluation or pilot project](https://avicennamodel.com/contact)**
+**[Discuss an evaluation or pilot project](https://www.avicennamodel.com/medical-ai-evaluation#enquiry)**
 
 ## Services
 
@@ -127,7 +127,7 @@ model responses are not published here.
 ## Contact
 
 For evaluation assignments, pilot projects and professional enquiries:
-**[avicennamodel.com/contact](https://avicennamodel.com/contact)**
+**[avicennamodel.com/medical-ai-evaluation](https://www.avicennamodel.com/medical-ai-evaluation#enquiry)**
 
 Please do not send patient data or confidential clinical documents with an enquiry.
 
